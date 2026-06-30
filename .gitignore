@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Zip assets
+Couple_pre-wedding_cinematic_film_202606302248_frames.zip
